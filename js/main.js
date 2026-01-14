@@ -11,7 +11,7 @@ $(document).ready(() => {
     if (location.href.includes('#about')) $('.about').removeClass('hidden');
 });
 
-$(document).one('click', '.modes .main', () => {
+$(document).one('click', '.modes .main', function() {
     $('main').fadeOut(500);
     $('aside').addClass('visible');
 
@@ -32,6 +32,7 @@ $(document).one('click', '.modes .main', () => {
 
         $('main').empty().html(html).show();
 
-        game.init();
+        let gameMode = $(this).data("gameMode")
+        game.init(gameMode);
     }, 1200);
 });

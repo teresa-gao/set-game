@@ -15,9 +15,9 @@ export default {
         'start-bot': 5000
     },
 
-    init() {
+    init(gameMode) {
         if (isDev) console.log('game init');
-
+        this.gameMode = gameMode;
         this.reset();
 
         deck.init();
