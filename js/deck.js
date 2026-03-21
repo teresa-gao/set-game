@@ -62,6 +62,8 @@ export default {
             this.shown.push(card);
             this.displayCard(card, pos);
         }
+
+        $('#stock-count').text(this.stock.length);
     },
 
     /**
@@ -88,6 +90,8 @@ export default {
                 this.shown.splice(this.shown.indexOf(card), 1);
             }
         });
+
+        $('#stock-count').text(this.stock.length);
     },
 
     /**
