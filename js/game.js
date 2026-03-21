@@ -20,6 +20,8 @@ export default {
         this.gameMode = gameMode;
         this.reset();
 
+        if (this.gameMode !== 'ai') $('.difficulty').attr('hidden', '');
+
         deck.init();
         tutorial.init();
         user.init();
